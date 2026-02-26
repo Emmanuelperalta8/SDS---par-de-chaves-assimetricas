@@ -1,0 +1,4 @@
+# Python minimo recomendado: 3.10
+# Instale com: pip install -r requirements.txt
+
+cryptography==44.0.2
